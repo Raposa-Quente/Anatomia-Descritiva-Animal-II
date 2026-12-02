@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unidade III | Anatomia Descritiva Animal II</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --background: #070b10;
+            --surface: #111923;
+            --surface-hover: #151f2b;
+            --border: #26313e;
+            --text: #f4f7fa;
+            --muted: #9aa7b5;
+            --blue: #1594ed;
+            --blue-light: #42b3ff;
+            --green: #4ade80;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        /* CABEÇALHO */
+
+        header {
+            height: 68px;
+            border-bottom: 1px solid #202832;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 6%;
+            background: rgba(7, 11, 16, 0.96);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            color: var(--text);
+        }
+
+        .brand img {
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+        }
+
+        .brand span {
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+        }
+
+        .nav-link {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .nav-link:hover {
+            color: var(--text);
+        }
+
+        /* APRESENTAÇÃO */
+
+        .hero {
+            position: relative;
+            min-height: 430px;
+            padding: 125px 6% 85px;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            width: 520px;
+            height: 420px;
+            right: -160px;
+            top: 0;
+            background: radial-gradient(
+                circle,
+                rgba(21, 148, 237, 0.22),
+                rgba(21, 148, 237, 0) 70%
+            );
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 720px;
+        }
+
+        .eyebrow {
+            color: var(--blue-light);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5vw, 62px);
+            line-height: 1.05;
+            letter-spacing: -1.5px;
+            margin-bottom: 27px;
+        }
+
+        .hero-description {
+            border-left: 2px solid var(--blue);
+            padding-left: 19px;
+            max-width: 690px;
+            color: #b7c2ce;
+            font-size: 15px;
+            line-height: 1.45;
+        }
+
+        /* CONTEÚDO */
+
+        .units-section {
+            padding: 55px 6% 75px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 50px;
+            margin-bottom: 35px;
+        }
+
+        .section-label {
+            color: var(--blue-light);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .section-header h2 {
+            font-size: 25px;
+            line-height: 1.2;
+        }
+
+        .section-note {
+            max-width: 390px;
+            color: #9fb0c0;
+            border-left: 2px solid var(--blue);
+            padding-left: 15px;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        /* CARDS DE RECURSOS */
+
+        .resources {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .resource {
+            position: relative;
+            min-height: 210px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+            transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                background 0.25s ease;
+        }
+
+        .resource:hover {
+            transform: translateY(-5px);
+            background: var(--surface-hover);
+            border-color: #344454;
+        }
+
+        .resource.available {
+            border-top: 2px solid var(--blue);
+        }
+
+        .resource-icon {
+            font-size: 25px;
+            margin-bottom: 17px;
+        }
+
+        .resource h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .resource p {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 18px;
+            color: #8794a2;
+            font-size: 9px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 700;
+        }
+
+        .status.available {
+            color: var(--green);
+        }
+
+        .resource-link {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .resource-link:focus-visible {
+            outline: 2px solid var(--blue-light);
+            outline-offset: 4px;
+            border-radius: 5px;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            border-top: 1px solid #202832;
+            padding: 28px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            color: #8793a0;
+            font-size: 11px;
+        }
+
+        footer strong {
+            color: #bfc9d3;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 850px) {
+            .resources {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .section-header {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .section-note {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 0 5%;
+            }
+
+            .brand span {
+                font-size: 12px;
+            }
+
+            .brand img {
+                width: 44px;
+                height: 44px;
+            }
+
+            .hero {
+                padding: 100px 5% 70px;
+                min-height: auto;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .units-section {
+                padding-left: 5%;
+                padding-right: 5%;
+            }
+
+            .resources {
+                grid-template-columns: 1fr;
+            }
+
+            .resource {
+                min-height: 190px;
+            }
+
+            footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+        <a href="index.html" class="brand">
+            <img
+                src="imagens/logo_raposa_transparente_canva.png"
+                alt="Logo da Anatomia Descritiva Animal II"
+            >
+
+            <span>ANATOMIA DESCRITIVA ANIMAL II</span>
+        </a>
+
+        <a href="#recursos" class="nav-link">
+            Recursos
+        </a>
+    </header>
+
+    <!-- APRESENTAÇÃO -->
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    Unidade III
+                </div>
+
+                <h1>
+                    Sistema Tegumentar
+                </h1>
+
+                <div class="hero-description">
+                    Materiais e recursos de estudo da Unidade III
+                    de Anatomia Descritiva Animal II, reunidos
+                    para auxiliar na aprendizagem do Sistema
+                    Tegumentar.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RECURSOS -->
+
+        <section class="units-section" id="recursos">
+
+            <div class="section-header">
+
+                <div>
+                    <div class="section-label">
+                        Conteúdo da unidade
+                    </div>
+
+                    <h2>
+                        Sistema Tegumentar
+                    </h2>
+                </div>
+
+                <div class="section-note">
+                    Acesse os materiais disponíveis e acompanhe
+                    a liberação dos demais recursos de estudo.
+                </div>
+
+            </div>
+
+            <div class="resources">
+
+                <!-- MATERIAIS -->
+
+                <a
+                    href="https://drive.google.com/drive/folders/1gbbZAb-fV6K5CtN05ro4QmO479gAo14R?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="resource-link"
+                >
+                    <article class="resource available">
+
+                        <div>
+                            <div class="resource-icon">📚</div>
+                            <h3>Materiais</h3>
+                            <p>
+                                Acesse os arquivos e conteúdos
+                                disponibilizados para a unidade.
+                            </p>
+                        </div>
+
+                        <span class="status available">
+                            Disponível
+                        </span>
+
+                    </article>
+                </a>
+
+                <!-- RESUMOS -->
+
+                <article class="resource">
+
+                    <div>
+                        <div class="resource-icon">📝</div>
+                        <h3>Resumos</h3>
+                        <p>
+                            Materiais de revisão e síntese
+                            dos principais conteúdos.
+                        </p>
+                    </div>
+
+                    <span class="status">
+                        Em breve
+                    </span>
+
+                </article>
+
+                <!-- QUESTÕES -->
+
+                <a
+                    href="https://www.thea.study/s/1367372201/1a80a90fe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="resource-link"
+                >
+                    <article class="resource available">
+
+                        <div>
+                            <div class="resource-icon">❓</div>
+                            <h3>Questões</h3>
+                            <p>
+                                Pratique os conteúdos da unidade
+                                por meio de questões.
+                            </p>
+                        </div>
+
+                        <span class="status available">
+                            Disponível
+                        </span>
+
+                    </article>
+                </a>
+
+                <!-- ATLAS -->
+
+                <article class="resource">
+
+                    <div>
+                        <div class="resource-icon">🔬</div>
+                        <h3>Atlas</h3>
+                        <p>
+                            Recursos visuais para auxiliar
+                            na identificação das estruturas.
+                        </p>
+                    </div>
+
+                    <span class="status">
+                        Em breve
+                    </span>
+
+                </article>
+
+                <!-- SIMULADOS -->
+
+                <article class="resource">
+
+                    <div>
+                        <div class="resource-icon">📋</div>
+                        <h3>Simulados</h3>
+                        <p>
+                            Teste seus conhecimentos e revise
+                            os assuntos estudados.
+                        </p>
+                    </div>
+
+                    <span class="status">
+                        Em breve
+                    </span>
+
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <div>
+            Anatomia Descritiva Animal II · Portal da Monitoria
+        </div>
+
+        <div>
+            Desenvolvido por
+            <strong>Gabriel Mendes e João Gabriel</strong>
+        </div>
+
+    </footer>
+
+</body>
+</html>
