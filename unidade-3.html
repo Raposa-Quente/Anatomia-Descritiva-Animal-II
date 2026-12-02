@@ -3,12 +3,15 @@
 <html lang="pt-BR">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Unidade III | Anatomia Descritiva Animal II</title>
+    <title>Unidade III | ANATOMIA DESCRITIVA ANIMAL II</title>
 
     <style>
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -16,6 +19,7 @@
         }
 
         :root {
+
             --background: #070b10;
             --surface: #111923;
             --surface-hover: #151f2b;
@@ -25,6 +29,7 @@
             --blue: #1594ed;
             --blue-light: #42b3ff;
             --green: #4ade80;
+
         }
 
         html {
@@ -32,370 +37,683 @@
         }
 
         body {
-            font-family: Arial, Helvetica, sans-serif;
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
             background: var(--background);
             color: var(--text);
             line-height: 1.5;
+
         }
 
-        /* CABEÇALHO */
+        /* =================================
+           CABEÇALHO
+        ================================= */
 
         header {
+
             height: 68px;
             border-bottom: 1px solid #202832;
+
             display: flex;
             align-items: center;
             justify-content: space-between;
+
             padding: 0 6%;
+
             background: rgba(7, 11, 16, 0.96);
+
         }
 
         .brand {
+
             display: flex;
             align-items: center;
             gap: 6px;
+
             text-decoration: none;
             color: var(--text);
+
         }
 
         .brand img {
+
             width: 52px;
             height: 52px;
+
             object-fit: contain;
+
         }
 
         .brand span {
+
             font-size: 15px;
             font-weight: 700;
             letter-spacing: 0.2px;
+
         }
 
         .nav-link {
+
             color: var(--muted);
             text-decoration: none;
             font-size: 14px;
+
             transition: 0.2s;
+
         }
 
         .nav-link:hover {
             color: var(--text);
         }
 
-        /* APRESENTAÇÃO */
+        /* =================================
+           HERO
+        ================================= */
 
         .hero {
+
             position: relative;
             min-height: 430px;
-            padding: 125px 6% 85px;
+
+            padding: 120px 6% 90px;
+
             overflow: hidden;
+
         }
 
         .hero::after {
+
             content: "";
             position: absolute;
+
             width: 520px;
             height: 420px;
+
             right: -160px;
             top: 0;
-            background: radial-gradient(
-                circle,
-                rgba(21, 148, 237, 0.22),
-                rgba(21, 148, 237, 0) 70%
-            );
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(21, 148, 237, 0.22),
+                    rgba(21, 148, 237, 0) 70%
+                );
+
             pointer-events: none;
+
         }
 
         .hero-content {
+
             position: relative;
             z-index: 1;
-            max-width: 720px;
+
+            max-width: 850px;
+
         }
 
         .eyebrow {
+
             color: var(--blue-light);
+
             font-size: 10px;
             font-weight: 700;
             letter-spacing: 3px;
+
             text-transform: uppercase;
+
             margin-bottom: 18px;
+
         }
 
         .hero h1 {
+
             font-size: clamp(38px, 5vw, 62px);
             line-height: 1.05;
             letter-spacing: -1.5px;
-            margin-bottom: 27px;
+
+            margin-bottom: 22px;
+
         }
 
-        .hero-description {
-            border-left: 2px solid var(--blue);
-            padding-left: 19px;
-            max-width: 690px;
+        .hero-subtitle {
+
             color: #b7c2ce;
-            font-size: 15px;
-            line-height: 1.45;
+            font-size: 16px;
+
+            border-left: 2px solid var(--blue);
+            padding-left: 18px;
+
+            max-width: 650px;
+
         }
 
-        /* CONTEÚDO */
+        /* =================================
+           CONTEÚDO
+        ================================= */
 
-        .units-section {
-            padding: 55px 6% 75px;
+        .content {
+
+            padding: 55px 6% 70px;
+
         }
 
-        .section-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 50px;
-            margin-bottom: 35px;
+        .content-header {
+
+            margin-bottom: 55px;
+
         }
 
         .section-label {
+
             color: var(--blue-light);
+
             font-size: 10px;
             font-weight: 700;
             letter-spacing: 3px;
+
             text-transform: uppercase;
+
             margin-bottom: 12px;
+
         }
 
-        .section-header h2 {
+        .content-header h2 {
+
             font-size: 25px;
             line-height: 1.2;
+
         }
 
-        .section-note {
-            max-width: 390px;
-            color: #9fb0c0;
-            border-left: 2px solid var(--blue);
-            padding-left: 15px;
+        /* =================================
+           SISTEMA
+        ================================= */
+
+        .system {
+
+            margin-bottom: 70px;
+
+        }
+
+        .system:last-child {
+            margin-bottom: 0;
+        }
+
+        .system-header {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            gap: 40px;
+
+            margin-bottom: 28px;
+
+        }
+
+        .system-title {
+
+            max-width: 650px;
+
+        }
+
+        .system-title small {
+
+            color: var(--blue-light);
+
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+
+            text-transform: uppercase;
+
+        }
+
+        .system-title h2 {
+
+            font-size: 30px;
+            line-height: 1.15;
+
+            margin-top: 7px;
+
+        }
+
+        .system-title p {
+
+            color: var(--muted);
             font-size: 13px;
-            line-height: 1.4;
+
+            margin-top: 9px;
+
         }
 
-        /* CARDS DE RECURSOS */
+        /* =================================
+           RECURSOS
+        ================================= */
 
         .resources {
+
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
+
+            grid-template-columns:
+                repeat(5, 1fr);
+
+            gap: 15px;
+
         }
 
         .resource {
+
             position: relative;
-            min-height: 210px;
+            isolation: isolate;
+
+            min-height: 190px;
+
             background: var(--surface);
+
             border: 1px solid var(--border);
             border-radius: 14px;
-            padding: 25px;
+
+            padding: 25px 17px;
+
             display: flex;
             flex-direction: column;
+            align-items: flex-start;
             justify-content: space-between;
+
             overflow: hidden;
+
+            text-decoration: none;
+            color: var(--text);
+
             transition:
                 transform 0.25s ease,
                 border-color 0.25s ease,
                 background 0.25s ease;
+
+        }
+
+        /* =================================
+           IMAGEM AO PASSAR O MOUSE
+        ================================= */
+
+        .resource::before {
+
+            content: "";
+            position: absolute;
+
+            inset: 0;
+
+            background-image: var(--resource-image);
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            opacity: 0;
+
+            transform: scale(1.08);
+
+            transition:
+                opacity 0.35s ease,
+                transform 0.5s ease;
+
+            z-index: -2;
+
+        }
+
+        .resource::after {
+
+            content: "";
+            position: absolute;
+
+            inset: 0;
+
+            background: rgba(7, 11, 16, 0.78);
+
+            opacity: 0;
+
+            transition: opacity 0.35s ease;
+
+            z-index: -1;
+
         }
 
         .resource:hover {
+
             transform: translateY(-5px);
-            background: var(--surface-hover);
+
             border-color: #344454;
+
+            background: var(--surface-hover);
+
         }
 
-        .resource.available {
-            border-top: 2px solid var(--blue);
+        .resource:hover::before {
+
+            opacity: 0.7;
+
+            transform: scale(1);
+
         }
+
+        .resource:hover::after {
+            opacity: 1;
+        }
+
+        .resource > * {
+
+            position: relative;
+            z-index: 1;
+
+        }
+
+        /* =================================
+           ÍCONE E TEXTO
+        ================================= */
 
         .resource-icon {
-            font-size: 25px;
-            margin-bottom: 17px;
+
+            font-size: 27px;
+            margin-bottom: 15px;
+
         }
 
         .resource h3 {
-            font-size: 18px;
-            margin-bottom: 8px;
+
+            font-size: 16px;
+            line-height: 1.2;
+
+            margin-bottom: 6px;
+
         }
 
         .resource p {
+
             color: var(--muted);
-            font-size: 12px;
-            line-height: 1.5;
+
+            font-size: 11px;
+            line-height: 1.4;
+
+        }
+
+        .resource:hover p {
+            color: #c6d0da;
         }
 
         .status {
+
             display: inline-block;
-            margin-top: 18px;
+
+            margin-top: 15px;
+
             color: #8794a2;
+
             font-size: 9px;
             text-transform: uppercase;
             letter-spacing: 1.5px;
+
             font-weight: 700;
+
         }
 
         .status.available {
             color: var(--green);
         }
 
-        .resource-link {
-            display: block;
-            color: inherit;
+        /* =================================
+           VOLTAR
+        ================================= */
+
+        .back {
+
+            padding: 0 6% 70px;
+
+        }
+
+        .back a {
+
+            display: inline-flex;
+            align-items: center;
+
+            gap: 8px;
+
+            color: var(--muted);
+
             text-decoration: none;
+            font-size: 13px;
+
+            transition: 0.2s;
+
         }
 
-        .resource-link:focus-visible {
-            outline: 2px solid var(--blue-light);
-            outline-offset: 4px;
-            border-radius: 5px;
+        .back a:hover {
+            color: var(--text);
         }
 
-        /* RODAPÉ */
+        /* =================================
+           RODAPÉ
+        ================================= */
 
         footer {
+
             border-top: 1px solid #202832;
+
             padding: 28px 6%;
+
             display: flex;
             justify-content: space-between;
             align-items: center;
+
             gap: 20px;
+
             color: #8793a0;
             font-size: 11px;
+
         }
 
         footer strong {
             color: #bfc9d3;
         }
 
-        /* RESPONSIVIDADE */
+        /* =================================
+           RESPONSIVIDADE
+        ================================= */
 
-        @media (max-width: 850px) {
+        @media (max-width: 1000px) {
+
             .resources {
-                grid-template-columns: repeat(2, 1fr);
+
+                grid-template-columns:
+                    repeat(3, 1fr);
+
             }
 
-            .section-header {
+        }
+
+        @media (max-width: 750px) {
+
+            .system-header {
+
                 flex-direction: column;
-                gap: 25px;
+                gap: 20px;
+
             }
 
-            .section-note {
-                max-width: 100%;
+            .resources {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
             }
+
         }
 
         @media (max-width: 600px) {
+
             header {
                 padding: 0 5%;
             }
 
-            .brand span {
-                font-size: 12px;
-            }
-
-            .brand img {
-                width: 44px;
-                height: 44px;
-            }
-
             .hero {
-                padding: 100px 5% 70px;
+
+                padding:
+                    95px 5%
+                    75px;
+
                 min-height: auto;
+
             }
 
             .hero h1 {
                 font-size: 40px;
             }
 
-            .units-section {
+            .content {
+
                 padding-left: 5%;
                 padding-right: 5%;
+
             }
 
             .resources {
                 grid-template-columns: 1fr;
             }
 
-            .resource {
-                min-height: 190px;
-            }
-
             footer {
+
                 flex-direction: column;
                 align-items: flex-start;
+
             }
+
+            .back {
+
+                padding-left: 5%;
+                padding-right: 5%;
+
+            }
+
         }
+
     </style>
+
 </head>
+
 
 <body>
 
-    <!-- CABEÇALHO -->
+
+    <!-- =================================
+         CABEÇALHO
+    ================================= -->
 
     <header>
-        <a href="index.html" class="brand">
+
+        <a
+            href="index.html"
+            class="brand"
+        >
+
             <img
                 src="imagens/logo_raposa_transparente_canva.png"
                 alt="Logo da Anatomia Descritiva Animal II"
             >
 
-            <span>ANATOMIA DESCRITIVA ANIMAL II</span>
+            <span>
+                ANATOMIA DESCRITIVA ANIMAL II
+            </span>
+
         </a>
 
-        <a href="#recursos" class="nav-link">
-            Recursos
+
+        <a
+            href="index.html"
+            class="nav-link"
+        >
+            Início
         </a>
+
     </header>
 
-    <!-- APRESENTAÇÃO -->
 
-    <main>
+    <!-- =================================
+         APRESENTAÇÃO
+    ================================= -->
 
-        <section class="hero">
-            <div class="hero-content">
+    <section class="hero">
 
-                <div class="eyebrow">
-                    Unidade III
-                </div>
+        <div class="hero-content">
 
-                <h1>
-                    Sistema Tegumentar
-                </h1>
+            <div class="eyebrow">
+                Unidade III
+            </div>
 
-                <div class="hero-description">
-                    Materiais e recursos de estudo da Unidade III
-                    de Anatomia Descritiva Animal II, reunidos
-                    para auxiliar na aprendizagem do Sistema
-                    Tegumentar.
-                </div>
+            <h1>
+                Sistema Tegumentar
+            </h1>
+
+            <div class="hero-subtitle">
+
+                Materiais e recursos de estudo da
+                Unidade III de Anatomia Descritiva Animal II.
 
             </div>
-        </section>
 
-        <!-- RECURSOS -->
+        </div>
 
-        <section class="units-section" id="recursos">
+    </section>
 
-            <div class="section-header">
 
-                <div>
-                    <div class="section-label">
-                        Conteúdo da unidade
-                    </div>
+    <!-- =================================
+         CONTEÚDOS
+    ================================= -->
+
+    <main class="content">
+
+        <div class="content-header">
+
+            <div class="section-label">
+                Conteúdos da unidade
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             SISTEMA TEGUMENTAR
+        ================================= -->
+
+        <section class="system">
+
+            <div class="system-header">
+
+                <div class="system-title">
+
+                    <small>
+                        Conteúdo I
+                    </small>
 
                     <h2>
-                        Sistema Tegumentar
+                        🐾 Sistema Tegumentar
                     </h2>
-                </div>
 
-                <div class="section-note">
-                    Acesse os materiais disponíveis e acompanhe
-                    a liberação dos demais recursos de estudo.
+                    <p>
+                        Materiais e ferramentas para o estudo
+                        do sistema tegumentar.
+                    </p>
+
                 </div>
 
             </div>
 
+
             <div class="resources">
+
 
                 <!-- MATERIAIS -->
 
@@ -403,44 +721,62 @@
                     href="https://drive.google.com/drive/folders/1gbbZAb-fV6K5CtN05ro4QmO479gAo14R?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="resource-link"
+                    class="resource"
+                    style="--resource-image: url('imagens/tegumento-materiais.jpg');"
                 >
-                    <article class="resource available">
 
-                        <div>
-                            <div class="resource-icon">📚</div>
-                            <h3>Materiais</h3>
-                            <p>
-                                Acesse os arquivos e conteúdos
-                                disponibilizados para a unidade.
-                            </p>
-                        </div>
+                    <div class="resource-icon">
+                        📁
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Materiais
+                        </h3>
+
+                        <p>
+                            Arquivos da disciplina.
+                        </p>
 
                         <span class="status available">
                             Disponível
                         </span>
 
-                    </article>
+                    </div>
+
                 </a>
+
 
                 <!-- RESUMOS -->
 
-                <article class="resource">
+                <div
+                    class="resource"
+                    style="--resource-image: url('imagens/tegumento-resumos.jpg');"
+                >
 
-                    <div>
-                        <div class="resource-icon">📝</div>
-                        <h3>Resumos</h3>
-                        <p>
-                            Materiais de revisão e síntese
-                            dos principais conteúdos.
-                        </p>
+                    <div class="resource-icon">
+                        📖
                     </div>
 
-                    <span class="status">
-                        Em breve
-                    </span>
+                    <div>
 
-                </article>
+                        <h3>
+                            Resumos
+                        </h3>
+
+                        <p>
+                            Material de revisão.
+                        </p>
+
+                        <span class="status">
+                            Em breve
+                        </span>
+
+                    </div>
+
+                </div>
+
 
                 <!-- QUESTÕES -->
 
@@ -448,70 +784,118 @@
                     href="https://www.thea.study/s/1367372201/1a80a90fe"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="resource-link"
+                    class="resource"
+                    style="--resource-image: url('imagens/tegumento-questoes.jpg');"
                 >
-                    <article class="resource available">
 
-                        <div>
-                            <div class="resource-icon">❓</div>
-                            <h3>Questões</h3>
-                            <p>
-                                Pratique os conteúdos da unidade
-                                por meio de questões.
-                            </p>
-                        </div>
+                    <div class="resource-icon">
+                        📝
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Questões
+                        </h3>
+
+                        <p>
+                            Pratique seus conhecimentos.
+                        </p>
 
                         <span class="status available">
                             Disponível
                         </span>
 
-                    </article>
+                    </div>
+
                 </a>
+
 
                 <!-- ATLAS -->
 
-                <article class="resource">
+                <div
+                    class="resource"
+                    style="--resource-image: url('imagens/tegumento-atlas.jpg');"
+                >
 
-                    <div>
-                        <div class="resource-icon">🔬</div>
-                        <h3>Atlas</h3>
-                        <p>
-                            Recursos visuais para auxiliar
-                            na identificação das estruturas.
-                        </p>
+                    <div class="resource-icon">
+                        🦴
                     </div>
 
-                    <span class="status">
-                        Em breve
-                    </span>
+                    <div>
 
-                </article>
+                        <h3>
+                            Atlas
+                        </h3>
+
+                        <p>
+                            Consulte estruturas anatômicas.
+                        </p>
+
+                        <span class="status">
+                            Em breve
+                        </span>
+
+                    </div>
+
+                </div>
+
 
                 <!-- SIMULADOS -->
 
-                <article class="resource">
+                <div
+                    class="resource"
+                    style="--resource-image: url('imagens/tegumento-simulado.jpg');"
+                >
 
-                    <div>
-                        <div class="resource-icon">📋</div>
-                        <h3>Simulados</h3>
-                        <p>
-                            Teste seus conhecimentos e revise
-                            os assuntos estudados.
-                        </p>
+                    <div class="resource-icon">
+                        🎯
                     </div>
 
-                    <span class="status">
-                        Em breve
-                    </span>
+                    <div>
 
-                </article>
+                        <h3>
+                            Simulados
+                        </h3>
+
+                        <p>
+                            Teste sua preparação.
+                        </p>
+
+                        <span class="status">
+                            Em breve
+                        </span>
+
+                    </div>
+
+                </div>
+
 
             </div>
+
         </section>
 
     </main>
 
-    <!-- RODAPÉ -->
+
+    <!-- =================================
+         VOLTAR
+    ================================= -->
+
+    <div class="back">
+
+        <a href="index.html">
+
+            ← Voltar para as unidades
+
+        </a>
+
+    </div>
+
+
+    <!-- =================================
+         RODAPÉ
+    ================================= -->
 
     <footer>
 
@@ -526,5 +910,7 @@
 
     </footer>
 
+
 </body>
+
 </html>
