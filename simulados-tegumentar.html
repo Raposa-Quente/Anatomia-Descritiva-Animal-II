@@ -252,6 +252,35 @@
             margin: auto;
         }
 
+        /* =================================
+           BOTÃO
+        ================================= */
+
+        .simulado-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            margin-top: 20px;
+            padding: 11px 15px;
+            border-radius: 7px;
+            background: var(--blue);
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+
+        .simulado-button:hover {
+            background: var(--blue-light);
+        }
+
+        /* =================================
+           STATUS
+        ================================= */
+
         .status {
             margin-top: 12px;
             color: #8794a2;
@@ -343,9 +372,7 @@
 
 </head>
 
-
 <body>
-
 
     <!-- =================================
          CABEÇALHO
@@ -375,7 +402,6 @@
 
     </header>
 
-
     <!-- =================================
          APRESENTAÇÃO
     ================================= -->
@@ -399,16 +425,13 @@
                 </h2>
 
                 <div class="hero-description">
-
                     Teste seus conhecimentos e revise
                     os conteúdos estudados do sistema tegumentar.
-
                 </div>
 
             </div>
 
         </section>
-
 
         <!-- =================================
              SIMULADOS
@@ -428,51 +451,55 @@
 
             </div>
 
-
             <div class="simulados">
-
 
                 <!-- SIMULADO 1 -->
 
-<article class="simulado">
+                <article class="simulado">
 
-    <div class="simulado-number">
-        01
-    </div>
+                    <div class="simulado-number">
+                        01
+                    </div>
 
-    <div class="simulado-content">
+                    <div class="simulado-content">
 
-        <div class="simulado-icon">
-            🎯
-        </div>
+                        <div class="simulado-icon">
+                            🎯
+                        </div>
 
-        <h3>
-            Simulado 1
-        </h3>
+                        <h3>
+                            Simulado 1
+                        </h3>
 
-        <p>
-            Teste seus conhecimentos
-            sobre o sistema tegumentar.
-        </p>
+                        <p>
+                            Teste seus conhecimentos
+                            sobre o sistema tegumentar.
+                        </p>
 
-    </div>
+                    </div>
 
-    <div>
-        <a
-            href="https://wayground.com/join?gc=44025547&source=liveDashboard"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="simulado-button"
-        >
-            ↗ Começar
-        </a>
+                    <div>
 
-        <div class="status available">
-            Disponível
-        </div>
-    </div>
+                        <a
+                            href="https://wayground.com/join?gc=44025547&source=liveDashboard"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="simulado-button"
+                        >
+                            ↗ Começar
+                        </a>
 
-</article>
+                        <div class="status available">
+                            Disponível
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
 
         <!-- =================================
              VOLTAR
@@ -487,7 +514,6 @@
         </div>
 
     </main>
-
 
     <!-- =================================
          RODAPÉ
@@ -505,7 +531,6 @@
         </div>
 
     </footer>
-
 
 </body>
 
